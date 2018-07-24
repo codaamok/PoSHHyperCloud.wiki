@@ -18,6 +18,7 @@ I recommend you also read the [HyperBackup process](https://github.com/codaamok/
 * [\<Targets>](#targets)
 * [\<Notifications>](#notifications)
 * [\<Log>](#log)
+* [Example](#example)
 
 ## \<Settings>
 
