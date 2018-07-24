@@ -8,11 +8,22 @@ I have not yet created an XML Schema Definition to validate parsed XML files to 
 
 I recommend you also read the [HyperBackup process](https://github.com/codaamok/HyperBackup/wiki/HyperBackup-process) wiki page to understand the processes of the script during execution.
 
-## Root element
+* [\<Settings>](#settings)
+* [\<VM>](#vm)
+  * [\<BackupRunningOnly>](#backuprunningonly)
+  * [\<SkipRemoteVerification>](#skipremoteverification)
+  * [\<SkipLocalChecksum>](#skiplocalchecksum)
+  * [\<Exclude>](#exclude)
+* [\<Applications>](#applications)
+* [\<Targets>](#targets)
+* [\<Notifications>](#notifications)
+* [\<Log>](#log)
+
+## \<Settings>
 
 The root element must be `<Settings>`.
 
-## VM element
+## \<VM>
 
 Only one `<VM>` element can have an `id` attribute value of `all`. This element's child elements' content impact the config of all virtual machines.
 
@@ -49,6 +60,14 @@ Possible values: `True` or `False`
 Can **not** be used in the `<VM id="all">` element, only for `<VM>` elements with unique `id` attributes.
 
 Use this element to exclude individual virtual machines from the backup process.
+
+## \<Applications>
+
+## \<Targets>
+
+## \<Notifications>
+
+## \<Log>
 
 ## Example
 
