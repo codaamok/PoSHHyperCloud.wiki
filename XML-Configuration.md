@@ -6,7 +6,7 @@ An XML configuration file must be parsed to the script in order to function. If 
 
 I have not yet created an XML Schema Definition to validate parsed XML files to the script. This is a task in the project [New features and improvements](https://github.com/codaamok/HyperBackup/projects/2).
 
-I recommend you also read the [HyperBackup process](https://github.com/codaamok/HyperBackup/wiki/HyperBackup-process) wiki page to understand the processes of the script during execution.
+I recommend you also read the [HyperBackup process](https://github.com/codaamok/HyperBackup/wiki/HyperBackup-process) wiki page to understand the workflow of the script.
 
 * [\<Settings>](#settings)
 * [\<VM>](#vm)
