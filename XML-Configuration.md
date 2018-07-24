@@ -26,9 +26,13 @@ The root element must be `<Settings>`.
 
 ## \<VM>
 
-Only one `<VM>` element can have an `id` attribute value of `all`. This element's child elements' content impact the config of all virtual machines.
+Child elements of this element configures all or individual virtual machines.
+
+Only one `<VM>` element can have an `id` attribute value of `all`, this node configures all virtual machines. 
 
 An unbounded number `<VM>` elements can occur but each must have a unique `id` attribute. The `id` value must be the unique identifier of the virtual machine. This can be retrieved by running `Get-VM | Select Name,Id` on the Hyper-V host.
+
+Individual `<VM>` nodes take precedence over whatever is configured in `<VM id="all">` node.
 
 #### \<BackupRunningOnly>
 
