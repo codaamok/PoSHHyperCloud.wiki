@@ -115,20 +115,20 @@ Configure the file extension of the archives, period not necessary.
 
 	<VM id="5e775ee9-59de-42b2-a48c-be850adea86f">
 		<SkipLocalChecksum>False</SkipLocalChecksum>
-		<SkipRemoteVerification>True</SkipRemoteVerification>
-		<Exclude>True</Exclude>
+		<SkipRemoteVerification>False</SkipRemoteVerification>
+		<Exclude>False</Exclude>
 	</VM>
 
 	<VM id="dbdcca1e-1f2f-47b6-ab19-30ffb092e224">
 		<SkipLocalChecksum>False</SkipLocalChecksum>
 		<SkipRemoteVerification>False</SkipRemoteVerification>
-		<Exclude>True</Exclude>
+		<Exclude>False</Exclude>
 	</VM>
 
 	<VM id="7fd15a07-4389-4f47-ba28-bcff11d1b37d">
 		<SkipLocalChecksum>False</SkipLocalChecksum>
 		<SkipRemoteVerification>False</SkipRemoteVerification>
-		<Exclude>True</Exclude>
+		<Exclude>False</Exclude>
 	</VM>
 
 	<Applications>
@@ -144,31 +144,31 @@ Configure the file extension of the archives, period not necessary.
 
 	<Targets>
 		<Local>
-			<Path>C:\Backups</Path>
-			<ExportPath>C:\Backups\exported</ExportPath>
+			<Path>C:\HyperBackup</Path>
+			<ExportPath>C:\HyperBackup\exported</ExportPath>
 			<Retention>1</Retention>
 		</Local>
 		<Remote RcloneType="b2">
 			<RcloneRemoteName>backblaze-b2</RcloneRemoteName>
-			<Path>bucket</Path>
-			<Retention>6</Retention>
+			<Path>HyperBackup</Path>
+			<Retention>2</Retention>
 		</Remote>
 		<Remote RcloneType="sftp">
 			<RcloneRemoteName>myvps</RcloneRemoteName>
-			<Path>/folder/</Path>
-			<Retention>3</Retention>
+			<Path>/HyperBackup/</Path>
+			<Retention>2</Retention>
 		</Remote>
 	</Targets>
 
 	<Notifications>
 		<Email>
-			<Enabled>True</Enabled>
+			<Enabled>False</Enabled>
 			<SMTPServer>smtp.gmail.com</SMTPServer>
 			<SMTPPort>587</SMTPPort>
 			<UseSSL>True</UseSSL>
-			<From>joe@bloggs.com</From>
-			<To>joe@bloggs.com</To>
-			<Username>joe@bloggs.com</Username>
+			<From>user@example.com</From>
+			<To>user@example.com</To>
+			<Username>user@example.com</Username>
 			<Password>asdlkasdljh292</Password>
 		</Email>
 	</Notifications>
