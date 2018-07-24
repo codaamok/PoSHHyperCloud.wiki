@@ -64,6 +64,14 @@ Use this element to exclude individual virtual machines from the backup process.
 
 ## \<Applications>
 
+Child elements of this element configures third party application dependencies.
+
+Currently only two third party applications are supported: Rclone and 7zip.
+
+### \<SevenZip>
+
+Child elements of this
+
 ## \<Targets>
 
 ## \<Notifications>
