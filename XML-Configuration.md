@@ -74,7 +74,19 @@ Currently only two third party applications are supported: Rclone and 7zip.
 
 ### \<SevenZip>
 
-Child elements of this
+Child elements of this element configures 7zip.
+
+#### \<Path>
+
+Absolute path to the 7z.exe, for example `C:\Program Files\7-Zip\7z.exe`.
+
+#### \<Password>
+
+Password used to encrypt archives.
+
+#### \<FileExtension>
+
+Configure the file extension of the archives, period not necessary.
 
 ## \<Targets>
 
