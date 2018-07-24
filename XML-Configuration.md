@@ -4,7 +4,7 @@ This page will detail the structure and supported values for the XML configurati
 
 An XML configuration file must be parsed to the script in order to function. If a path to an XML file is not given, it assumes `Settings.xml` exists in the same directory as the script. If `Settings.xml` does not exist, nothing happens.
 
-I have not yet created an XML Schema Definition to validate parsed XML files to the script. This is marked as a [project goal](https://github.com/codaamok/HyperBackup).
+I have not yet created an XML Schema Definition to validate parsed XML files to the script. This is a task in the project [New features and improvements](https://github.com/codaamok/HyperBackup/projects/2).
 
 I recommend you also read the [HyperBackup process](https://github.com/codaamok/HyperBackup/wiki/HyperBackup-process) wiki page to understand the processes of the script during execution.
 
