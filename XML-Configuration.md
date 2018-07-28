@@ -68,9 +68,17 @@ Use this element to exclude individual virtual machines from the backup process.
 
 ## \<Applications>
 
-Child elements of this element configures third party application dependencies.
+Child elements of this element configures applications used by HyperBackup.
 
-Currently only two third party applications are supported: Rclone and 7zip.
+Currently only two third party applications are supported: Rclone and 7zip. This element also configures the hashing algorithm.
+
+### \<Hash>
+
+The only child element of this element configures the algorithm used to calculate file hash.
+
+#### \<Algorithm>
+
+Specify one of the support algorithms for the `Get-FileHash` cmdlet, [more information at Microsoft docs](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/get-filehash?view=powershell-6#optional-parameters).
 
 ### \<SevenZip>
 
