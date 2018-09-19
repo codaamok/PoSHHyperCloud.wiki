@@ -2,11 +2,9 @@
 
 This page will detail the structure and supported values for the XML configuration file.
 
-An XML configuration file must be parsed to the script in order to function. If a path to an XML file is not given, it assumes `Settings.xml` exists in the same directory as the script. If `Settings.xml` does not exist, nothing happens.
+An XML configuration file must be parsed to the script in order to function. If a path to an XML file is not given, it assumes `settings.xml` exists in the same directory as the script. If `settings.xml` does not exist, nothing happens.
 
-I have not yet created an XML Schema Definition to validate parsed XML files to the script. This is a task in the project [New features and improvements](https://github.com/codaamok/HyperBackup/projects/2).
-
-I recommend you also read the [HyperBackup process](https://github.com/codaamok/HyperBackup/wiki/HyperBackup-process) wiki page to understand the workflow of the script.
+See project [New features and improvements](https://github.com/codaamok/HyperBackup/projects/2) for what my plans are.
 
 * [\<Settings>](#settings)
 * [\<VM>](#vm)
@@ -90,11 +88,19 @@ Absolute path to the 7z.exe, for example `C:\Program Files\7-Zip\7z.exe`.
 
 #### \<Password>
 
-Password used to encrypt archives.
+Optionally specify a password used to encrypt the archives created by 7zip. Leave blank if you do not want to encrypt.
 
 #### \<FileExtension>
 
 Configure the file extension of the archives, period not necessary.
+
+### \<Rclone>
+
+Child elements of this element configures Rclone.
+
+#### \<Path>
+
+Absolute path to the rclone.exe, for example `C:\rclone\rclone.exe`.
 
 ## \<Targets>
 
